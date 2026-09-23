@@ -1,12 +1,12 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Discover, understand, and safely clean up cloud resources",
   "homepage": "https://loomx.ai/steward",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/loomx-ai/steward/releases/download/v0.3.0/steward_0.3.0_windows_amd64.zip",
-      "hash": "3369d620b8961edcf4b0685a043116388d07d3a8869546b1d8c136589fa4908c"
+      "url": "https://github.com/loomx-ai/steward/releases/download/v0.3.1/steward_0.3.1_windows_amd64.zip",
+      "hash": "ecd2cfe84aa2628c9123ab2dc1f534394be8536405deed9edcbd53100d8c1884"
     }
   },
   "bin": "steward.exe",
